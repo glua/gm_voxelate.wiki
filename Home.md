@@ -1,13 +1,13 @@
 # Voxelate Documentation
 
-The module adds the voxels entity. You spawn it like this:
+This module adds the voxels entity. You spawn it like this:
 
 ```lua
 local myVoxels = ents.Create("voxels")
 ```
 
 This should be done on the server side. You should not try creating, configuring
-or interacting with voxels on the client side. They are networked to the client automatically.
+or interacting with voxels on the client side via lua. They are networked to the client automatically.
 
 Voxels are configured by setting their config variable. Like this:
 
@@ -96,4 +96,4 @@ Your atlas texture should have dimensions that are powers of 2. Otherwise it wil
 
 You can use the "Point Sample" option on the texture if you want a Minecraft-esque look. This may create artifacts at a distance.
 
-You can try disabling MIPMAPS to deal with artifacts, but this will cause similar artifacts as the above option and will look really out of place.
+You can try disabling mipmaps to deal with artifacts, but this will cause similar artifacts as the above option and will look really out of place.
