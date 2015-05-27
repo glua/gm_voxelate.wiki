@@ -1,6 +1,6 @@
 # Voxelate Documentation
 
-This module adds the voxels entity. You spawn it like this:
+This module adds the voxels entity. You spawn it like any other entity:
 
 ```lua
 local myVoxels = ents.Create("voxels")
