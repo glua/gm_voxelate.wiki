@@ -79,7 +79,7 @@ See the following section on Voxel Type Options.
 - Default: 0?
 The index in the atlas used for the block's texture. Cells in the atlas are numbered in rows from left to right, top to bottom.
 
-### atlasIndex_[xyz](Pos|Neg)
+### atlasIndex_\[xyz](Pos|Neg)
 - Type: Number
 - Default: atlasIndex
 The index in the atlas to use for each side. Will override whatever you used for atlasIndex.
