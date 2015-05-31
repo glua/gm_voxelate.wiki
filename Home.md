@@ -114,6 +114,12 @@ Sets IDs of voxels in the region from the **integer voxel coordinates** (x,y,z) 
 ### Voxels:setRegionAt(v1,v2,d)
 Sets the IDs of voxels in the region from the **world position** v1 to v2. The vectors v1 and v2 do not need to be ordered. You should always use this when you can because the networking is optimized.
 
+### Voxels:setSphere(x,y,z,r,d)
+Sets the IDs of voxels in the sphere centered at the **integer voxel coordinates** (x,y,z) with a radius of r voxels to d. You should always use this when you can because the networking is optimized.
+
+### Voxels:setSphereAt(pos,r,d)
+Sets the IDs of voxels in the sphere centered at the **world position** pos with a radius of r source units to d. You should always use this when you can because the networking is optimized.
+
 ## Atlas Setup
 
 The atlas must be a VMT/VTF pair, not a PNG.
