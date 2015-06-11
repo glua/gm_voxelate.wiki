@@ -32,35 +32,41 @@ of them to get anything to appear.
 ### dimensions
 - Type: Vector
 - Default: Vector(1,1,1)
+
 This option specifies the dimensions of the system of voxels, in chunks. Chunk sizes are currently hardcoded 16x16x16 blocks, but *this may change*.
 You should use integers here, floating point numbers will be truncated. The lower corner of the first chunk will be on the entity's origin. Chunks will grow out in the positive x/y/z directions.
 
 ### scale
 - Type: Number
 - Default: 1
+
 This controls the size of the voxels themselves. The number corrisponds the the width of a single voxel. Leaving this at the default setting is not reccomended. Very small values will probably cause you to crash
 if you have physical meshes enabled.
 
 ### drawExterior
 - Type: Bool
 - Default: false
+
 This controls whether meshe faces will generate on the outer bounds of the system of voxels.
 You should only ever use it if your voxel system does not fill the whole map. Otherwise leave it off.
 
 ### atlasMaterial
 - Type: String
 - Default: "models/debug/debugwhite"
+
 This is the material that the voxel system will pull textures from. It should be a grid of textures for voxels. It should exist clientside. It must be a VMT, not a PNG.
 See the section on atlas setup for more info.
 
 ### atlasWidth/atlasHeight
 - Type: Number
 - Default: 1
+
 These two settings control the dimensions of the grid in the texture atlas. They should match how you design your texture atlas.
 
 ### useMeshCollisions
 - Type: Bool
 - Default: false
+
 Enables mesh collisions. This will cause the server to generate collision meshes as the client generates visual meshes.
 This will cause the server to use more memory and spend more time updating chunks.
 It will allow physical objects to collide with the system of voxels.
@@ -69,6 +75,7 @@ Players, bullets, and other traces will always be able to collide with the voxel
 ### voxelTypes
 - Type: Table
 - Default: {}
+
 A table of voxel types. The keys are block IDs, which can range from 0-255. The values are tables of settings for that specific block type.
 See the following section on Voxel Type Options.
 
@@ -76,12 +83,14 @@ See the following section on Voxel Type Options.
 
 ### atlasIndex
 - Type: Number
-- Default: 0?
+- Default: 0
+
 The index in the atlas used for the block's texture. Cells in the atlas are numbered in rows from left to right, top to bottom.
 
 ### atlasIndex_\[xyz](Pos|Neg)
 - Type: Number
 - Default: atlasIndex
+
 The index in the atlas to use for each side. Will override whatever you used for atlasIndex.
 
 ## Methods
