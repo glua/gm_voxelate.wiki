@@ -63,6 +63,12 @@ See the section on atlas setup for more info.
 
 These two settings control the dimensions of the grid in the texture atlas. They should match how you design your texture atlas.
 
+### atlasIsPadded
+- Type: Bool
+- Default: false
+
+Adjusts UV mapping for a padded atlas generated with my voxtex utility.
+
 ### useMeshCollisions
 - Type: Bool
 - Default: false
