@@ -133,7 +133,7 @@ Sets the IDs of voxels in the sphere centered at the **world position** pos with
 
 The atlas must be a VMT/VTF pair, not a PNG.
 
-Here is a sample VMT:
+Here is a sample material:
 
 ```
 "VertexLitGeneric"
@@ -142,8 +142,6 @@ Here is a sample VMT:
 }
 ```
 
-Your atlas texture should have dimensions that are powers of 2. Otherwise it will be resized to a power of 2 and create artifacts.
+You can use [my texture packing utility](https://github.com/lunation/voxtex) to easily create atlas textures.
 
-You can use the "Point Sample" option on the texture if you want a Minecraft-esque look. This may create artifacts at a distance.
-
-You can try disabling mipmaps to deal with artifacts, but this will cause similar artifacts as the above option and will look really out of place.
+If you want to implement separate "texture packs", I recommend you do so by hot-swapping the texture in the VMT.
